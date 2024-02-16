@@ -1,6 +1,7 @@
 Welcome to the brazmas wiki!
 
 
-![CMPUT301 mock UI](https://github.com/CMPUT301W24T32/brazmas/assets/68489974/683b5e7a-7ccb-4357-8758-32fb62b70fb5)
 
 
+
+![Project (2)](https://github.com/CMPUT301W24T32/brazmas/assets/68489974/a5ac961c-ca5a-4bec-8819-b5e24353d410)
