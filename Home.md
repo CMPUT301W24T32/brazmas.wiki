@@ -11,3 +11,8 @@ MOCK UI:
 
 STORYBOARD:
 ![CMPUT 301 Project part 2](https://github.com/CMPUT301W24T32/brazmas/assets/77424006/331a5f82-e459-4755-9ea0-c32f541a203a)
+
+
+CRC CARDS:
+![CMPUT 301 CRC](https://github.com/CMPUT301W24T32/brazmas/assets/68489974/8d7cf059-4802-4871-8105-8daa9125a4ae)
+
