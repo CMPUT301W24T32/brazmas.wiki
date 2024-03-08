@@ -2,4 +2,6 @@
 
 
 
-![Project](https://github.com/CMPUT301W24T32/brazmas/assets/158530203/30a3b616-fe50-4220-8c12-afbf0dcffdc4)
+
+![Project](https://github.com/CMPUT301W24T32/brazmas/assets/158530203/8a5b776f-458b-4e1f-ae25-922da5ba7d52)
+![Frame 3839](https://github.com/CMPUT301W24T32/brazmas/assets/158530203/f46ac4c8-10af-4161-9273-e57b2137810e)
